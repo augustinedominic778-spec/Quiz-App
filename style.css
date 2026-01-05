@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.7)),
+              url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2133&auto=format&fit=crop') center/cover fixed no-repeat;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.quiz-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  font-size: 2rem;
+  margin: 20px 0;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+}
+
+button {
+  padding: 14px 34px;
+  font-size: 1.1rem;
+  background: #4ecdc4;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #45b7aa;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.options {
+  margin: 35px 0;
+}
+
+.option {
+  background: rgba(255,255,255,0.2);
+  padding: 16px;
+  margin: 12px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.option:hover {
+  background: rgba(255,255,255,0.35);
+  transform: translateX(8px);
+}
+
+.option.correct {
+  background: #28a745 !important;
+  border-color: #218838;
+}
+
+.option.wrong {
+  background: #dc3545 !important;
+  border-color: #c82333;
+}
+
+.progress-container {
+  height: 12px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 6px;
+  margin: 25px 0;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+.score, .timer {
+  font-size: 1.3rem;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+#nextBtn {
+  display: none;
+}
